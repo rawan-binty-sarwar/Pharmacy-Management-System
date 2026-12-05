@@ -1,0 +1,8 @@
+Regular,101,Napa,10.0,3,2028-12-31,None
+Regular,102,Seclo,7.0,0,2028-06-15,None
+Special,103,Azithromycin,35.0,25,2027-11-20,Prescription Only
+Regular,105,Histacin,2.0,5,2024-01-01,None
+Regular,106,Ace,15.0,120,2029-03-12,None
+Special,104,Sedil,40.0,75,2028-12-31,Prescription Only
+Special,107,Glicid,30.0,110,2028-12-31,Prescription Only
+Special,109,Napa extends,20.0,95,2029-12-12,Prescriton Only
